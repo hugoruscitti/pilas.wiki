@@ -1,4 +1,4 @@
-# ¿Cómo participar del desarrollo de pilas engine?
+# ¿Cómo participar del desarrollo de pilas-engine?
 
 pilas-engine es un proyecto de software libre, y se desarrolla
 de forma colaborativa por el equipo de desarrollo y la comunidad.
