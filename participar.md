@@ -3,6 +3,10 @@
 pilas-engine es un proyecto de software libre, y se desarrolla
 de forma colaborativa por el equipo de desarrollo y la comunidad.
 
+![Alt text](https://monosnap.com/file/4ZsTuwvijvEFAQJhHn2uUak8IBvBn6.png)
+
+
+
 Si quieres participar del desarrollo, lo mejor es que elijas
 una tarea que te resulte interesante y contribuir en ello.
 
@@ -17,17 +21,14 @@ ayudarnos a resolver preguntas de otros usuarios.
 El foro también es el lugar ideal para aportar ideas, conversar, y publicar
 juegos. Hay un montón de cosas geniales ahí.
 
-## 2 - Sugerir ideas y mejoras
 
-Puedes ayudarnos escribiendo un mensaje en el foro, o
-
-## 3 - Mejorar el manual
+## 2 - Mejorar el manual
 
 El manual de pilas-engine está disponible en github (https://github.com/hugoruscitti/pilas-manual),
 se puede clonar y publicar cambios libremente. Este repositorio genera de forma automática
 la del manual de pilas y la versión web que está en: http://hugoruscitti.github.io/pilas-manual/
  
-## 4 - Contribuir corrigiendo bugs y haciendo mejoras
+## 3 - Contribuir corrigiendo bugs y haciendo mejoras
 
 Si quieres programar, también está disponible el listado de tareas para realizar
 y las cosas que tenemos por mejorar. Puedes tomar cualquiera de las tareas que veas
@@ -35,7 +36,10 @@ en la sección issues (que no estén asignadas a nadie) y luego enviarnos un pul
 
 https://github.com/hugoruscitti/pilas
 
-## 5 - Crear nuevos cursos o tutoriales
+Ten en cuenta que señalamos las tareas que nos parecen ideales para contribuidores
+con la etiqueta ```para-colaborador```.
+
+## 4 - Crear nuevos cursos o tutoriales
 
 Necesitamos tutoriales, juegos y cursos sobre pilas-engine. Si tienes un perfil
 docente o simplemente te gusta enseñar, te invitamos a escribir y diseñar cursos
@@ -44,7 +48,7 @@ permiso para subirlo a la web (en la sección documentación).
 
 http://www.pilas-engine.com.ar
 
-## 6 - Participar de las nuevas propuestas y aportar ideas
+## 5 - Participar de las nuevas propuestas y aportar ideas
 
 El nivel más complejo de participación es ayudarnos a planificar y diseñar
 las características nuevas de pilas-engine, aquí planificamos las re-estructuraciones
