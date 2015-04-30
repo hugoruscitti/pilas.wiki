@@ -49,6 +49,19 @@ Luego, instalar box2d y pilas usando el comando ``easy_install``:
     sudo easy_install -U box2d
     sudo easy_install -U pilas
 
+### Instalación con virtualenv
+
+Luego de instalar los paquetes necesarios de su distribución Linux, es posible instalar Pilas Engine y sus dependencias usando `virtualenv`, siguiendo los siguientes pasos:
+
+    ~$ git clone http://github.com/hugoruscitti/pilas
+    ~$ cd pilas
+    ~/pilas $ virtualenv --no-setuptools --system-site-packages ~/virtualenv-pilas
+    ~/pilas $ source ~/virtualenv-pilas/bin/activate
+    ~/pilas $ python setup.py build
+    ~/pilas $ python setup.py install
+    ~/pilas $ easy_install -U box2d
+
+
 ### Instalación en OSX
 
 Antes de continuar necesitas tener instalado homebrew, y luego
