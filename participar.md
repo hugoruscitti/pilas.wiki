@@ -26,7 +26,7 @@ juegos. Hay un montón de cosas geniales ahí.
 
 El manual de pilas-engine está disponible en github (https://github.com/hugoruscitti/pilas-manual),
 se puede clonar y publicar cambios libremente. Este repositorio genera de forma automática
-la del manual de pilas y la versión web que está en: http://hugoruscitti.github.io/pilas-manual/
+el manual de pilas y la versión web que está en: http://hugoruscitti.github.io/pilas-manual/
  
 ## 3 - Contribuir corrigiendo bugs y haciendo mejoras
 
