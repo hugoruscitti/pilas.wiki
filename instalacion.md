@@ -5,6 +5,7 @@ una serie de dependencias:
 
 (en ubuntu 10.04 habilitar la fuente de software "universe" antes)
 
+    sudo apt-get update
     sudo apt-get install python-setuptools python-qt4 python-qt4-gl git-core python-qt4-phonon build-essential python-dev swig subversion python-pygame
 
 Luego, instalar box2d:
@@ -19,6 +20,27 @@ y por último, obtener e instalar pilas desde el respositorio:
     python setup.py build
     sudo python setup.py install
     pilasengine
+
+### Instalación en Kubuntu 14
+
+Son muy similares a las instrucciones de Ubuntu, primero tenemos que instalar todas las dependencias directamente desde los repositorios oficiales:
+
+   sudo apt-get update
+   sudo apt-get install python-setuptools python-qt4 python-qt4-gl git-core python-qt4-phonon build-essential python-dev swig subversion python-pygame
+
+Luego, instalar box2d:
+
+    sudo easy_install -U box2d
+
+y por último, obtener e instalar pilas desde el respositorio:
+
+    git clone http://github.com/hugoruscitti/pilas
+
+    cd pilas
+    python setup.py build
+    sudo python setup.py install
+    pilasengine
+
 
 ### Instalación en Open Suse 12.2
 
