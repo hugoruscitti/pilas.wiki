@@ -25,8 +25,8 @@ y por último, obtener e instalar pilas desde el respositorio:
 
 Son muy similares a las instrucciones de Ubuntu, primero tenemos que instalar todas las dependencias directamente desde los repositorios oficiales:
 
-   sudo apt-get update
-   sudo apt-get install python-setuptools python-qt4 python-qt4-gl git-core python-qt4-phonon build-essential python-dev swig subversion python-pygame
+    sudo apt-get update
+    sudo apt-get install python-setuptools python-qt4 python-qt4-gl git-core python-qt4-phonon build-essential python-dev swig subversion python-pygame
 
 Luego, instalar box2d:
 
