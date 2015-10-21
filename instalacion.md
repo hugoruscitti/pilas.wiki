@@ -98,3 +98,13 @@ desde el repositorio:
     git clone http://github.com/hugoruscitti/pilas.git
     cd pilas
     python bin/pilasengine
+
+### Instalación en Arch Linux
+
+Si se tiene instalado [yaourt](https://wiki.archlinux.org/index.php/Yaourt) se puede utilizar el paquete **pilas-engine-git** que se encarga de clonar el repositorio de esta misma página e instalarlo.
+
+    yaourt pilas-engine-git
+
+Luego se puede ejecutar desde la terminal utilizando el comando
+
+    pilasengine
