@@ -90,7 +90,7 @@ Antes de continuar necesitas tener instalado homebrew, y luego
 instalar las dependencias así:
 
     brew install pyqt box2d swig
-    sudo easy_install -U box2d
+    sudo easy_install -U box2d-py
 
 y luego si, vas a poder clonar y utilizar pilas directamente
 desde el repositorio:
@@ -108,3 +108,4 @@ Si se tiene instalado [yaourt](https://wiki.archlinux.org/index.php/Yaourt) se p
 Luego se puede ejecutar desde la terminal utilizando el comando
 
     pilasengine
+
