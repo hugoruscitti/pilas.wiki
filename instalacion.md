@@ -90,7 +90,14 @@ Antes de continuar necesitas tener instalado homebrew, y luego
 instalar las dependencias así:
 
     brew install pyqt box2d swig
-    sudo easy_install -U box2d-py
+    brew install homebrew/python/pygame
+
+Luego instalar pybox2d así:
+
+    git clone https://github.com/pybox2d/pybox2d
+    cd pybox2d
+    python setup.py build
+    sudo python setup.py install
 
 y luego si, vas a poder clonar y utilizar pilas directamente
 desde el repositorio:
