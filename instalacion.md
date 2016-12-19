@@ -12,6 +12,19 @@ Luego, instalar box2d:
 
     sudo easy_install -U box2d
 
+Algo antes del último paso, si estás usando ubuntu 16.10 o una versión posterior, tendrías que ejecutar
+estos pasos también:
+
+```
+sudo su
+echo "deb http://archive.ubuntu.com/ubuntu/ xenial universe" >> /etc/apt/sources.list
+echo "deb http://archive.ubuntu.com/ubuntu/ xenial-updates universe" >> /etc/apt/sources.list
+apt-get update
+apt-get install python-qt4=4.11.4+dfsg-1build4 python-qt4-gl=4.11.4+dfsg-1build4 python-qt4-phonon=4.11.4+dfsg-1build4
+apt-mark hold python-qt4 python-qt4-gl python-qt4-phonon
+exit
+```
+
 y por último, obtener e instalar pilas desde el respositorio:
 
     git clone http://github.com/hugoruscitti/pilas
