@@ -32,6 +32,16 @@ y por último, obtener e instalar pilas desde el respositorio:
     cd pilas
     python setup.py build
     sudo python setup.py install
+
+A partir de la versión 1.4.11 es necesario compilar manualmente pybox2d -b 2.3.1, lo puedes hacer siguiendo estos pasos:
+
+    git clone https://github.com/pybox2d/pybox2d -b 2.3.1
+    cd pybox2d
+    python setup.py build
+    sudo python setup.py install
+
+Ahora si ejecuta de pilasengine
+
     pilasengine
 
 ### Instalación en Kubuntu 14
