@@ -112,7 +112,8 @@ Luego de instalar los paquetes necesarios de su distribución Linux, es posible 
 Antes de continuar necesitas tener instalado homebrew, y luego
 instalar las dependencias así:
 
-    brew install pyqt box2d swig
+    brew install cartr/qt4/pyqt 
+    brew install box2d swig
     brew install homebrew/python/pygame
 
 Luego instalar pybox2d así:
